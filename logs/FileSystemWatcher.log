@@ -1,0 +1,19 @@
+2026-04-02 09:04:03,554 - FileSystemWatcher - INFO - Drop folder: AI_Employee_Vault\Inbox
+2026-04-02 09:04:03,555 - FileSystemWatcher - INFO - Starting FileSystemWatcher
+2026-04-02 09:04:03,555 - FileSystemWatcher - INFO - Vault path: AI_Employee_Vault
+2026-04-02 09:04:03,555 - FileSystemWatcher - INFO - Drop folder: AI_Employee_Vault\Inbox
+2026-04-02 09:04:03,557 - FileSystemWatcher - INFO - Watching for new files in: AI_Employee_Vault\Inbox
+2026-04-02 09:04:03,557 - FileSystemWatcher - ERROR - Fatal error: name 'time' is not defined
+Traceback (most recent call last):
+  File "D:\GIAIC\Hackathon-0\Personal-AI-Employee\watchers\filesystem_watcher.py", line 256, in run
+    time.sleep(1)
+    ^^^^
+NameError: name 'time' is not defined. Did you forget to import 'time'?
+2026-04-02 09:04:42,068 - FileSystemWatcher - INFO - Drop folder: AI_Employee_Vault\Inbox
+2026-04-02 09:04:42,068 - FileSystemWatcher - INFO - Starting FileSystemWatcher
+2026-04-02 09:04:42,068 - FileSystemWatcher - INFO - Vault path: AI_Employee_Vault
+2026-04-02 09:04:42,069 - FileSystemWatcher - INFO - Drop folder: AI_Employee_Vault\Inbox
+2026-04-02 09:04:42,070 - FileSystemWatcher - INFO - Watching for new files in: AI_Employee_Vault\Inbox
+2026-04-02 09:05:13,759 - FileSystemWatcher - INFO - Created action file: AI_Employee_Vault\Needs_Action\FILE_57d96f9b_20260402_090513.md
+2026-04-02 09:05:13,760 - FileSystemWatcher - INFO - Processed file: AI_Employee_Vault\Inbox\test-file.md -> AI_Employee_Vault\Needs_Action\FILE_57d96f9b_20260402_090513.md
+2026-04-02 09:54:28,089 - FileSystemWatcher - INFO - FileSystemWatcher stopped by user

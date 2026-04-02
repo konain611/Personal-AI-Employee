@@ -1,0 +1,18 @@
+# Python 3.13+
+# AI Employee Watchers - Bronze Tier
+
+# Core dependencies
+watchdog>=4.0.0          # File system monitoring
+
+# Optional: For Gmail watcher (future tiers)
+# google-api-python-client>=2.0.0
+# google-auth-httplib2>=0.1.0
+# google-auth-oauthlib>=1.0.0
+
+# Optional: For WhatsApp watcher (future tiers)  
+# playwright>=1.40.0
+
+# Development
+# pytest>=7.0.0          # Testing
+# black>=23.0.0          # Code formatting
+# flake8>=6.0.0          # Linting
